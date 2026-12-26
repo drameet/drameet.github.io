@@ -50,8 +50,8 @@
   "awards": [
     {
       "year": "Dec 2026",
-      "title": "Competitive Innovation Paper Award — 60th Indian Orthodontic Conference (IOC), New Delhi",
-      "detail": "Clinical Innovation Competitive Paper (PCI) category · Indian Orthodontic Society (IOS)."
+      "title": "First Prize — Best Paper in Clinical Innovation, 60th Indian Orthodontic Conference (IOC)",
+      "detail": "AI-assisted diagnostics · Clinical Innovation Competitive Paper (PCI) category, Conf. No. M102 · New Delhi."
     },
     {
       "year": "Oct 2026",
@@ -275,6 +275,18 @@
     }
   ],
   "speaking": [
+    {
+      "year": "Dec 2026",
+      "title": "Invited Guest Lecture",
+      "event": "Maulana Azad Institute of Dental Sciences (MAIDS)",
+      "location": "New Delhi"
+    },
+    {
+      "year": "Dec 2026",
+      "title": "Invited Presenter — Google AI for Science (APAC)",
+      "event": "Google Developer Groups (GDG) — APAC AI for Science DevFest",
+      "location": "Asia Pacific"
+    },
     {
       "year": "Dec 2026",
       "title": "Course Director & Chief Mentor — \"The AI-Enhanced Orthodontist\" (Full-Day Program)",

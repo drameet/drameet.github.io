@@ -27,7 +27,7 @@ Certified in AI in Healthcare (IIIT Hyderabad, March 2026) and Founder of DENMED
 
 ## Recent Highlights & Awards
 
-- **Dec 2026 — Competitive Innovation Paper Award — 60th Indian Orthodontic Conference (IOC), New Delhi** (Clinical Innovation Competitive Paper (PCI) category · Indian Orthodontic Society (IOS).)
+- **Dec 2026 — First Prize — Best Paper in Clinical Innovation, 60th Indian Orthodontic Conference (IOC)** (AI-assisted diagnostics · Clinical Innovation Competitive Paper (PCI) category, Conf. No. M102 · New Delhi.)
 - **Oct 2026 — IDA National Award — Charaka for Clinical Excellence in Orthodontics 2026** (Indian Dental Association · Conferred at Mumbai, October 17, 2026.)
 - **Nov 2026 — Shortlisted Team Lead — Startup Buildathon India 2026 (Bengaluru City Buildathon)** (Google DeepMind × Google Cloud (powered by Hack2skill, Nasscom & Headstart) · Nov 20–21, 2026.)
 - **2025 — Indian Orthodontic Society (IOS) Student Research Grant (Guide)** (Awarded to Dr. Uday Kiran — accuracy & reproducibility of smartphone LiDAR, TrueDepth, and 3D photogrammetry.)
