@@ -1,0 +1,6 @@
+.env
+.env.*
+literature/papers/
+node_modules/
+.DS_Store
+Thumbs.db

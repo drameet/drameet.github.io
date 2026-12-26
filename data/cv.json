@@ -1,0 +1,332 @@
+{
+  "profile": {
+    "name": "Prof. Ameet V. Revankar",
+    "shortName": "Ameet V. Revankar",
+    "role": "Professor, Orthodontics & Dentofacial Orthopedics",
+    "brand": "DENMED AI",
+    "tagline": "Clinician, Educator, and AI-in-Healthcare Innovator — advancing precision biomechanics, 3D CBCT diagnostics, laser-accelerated orthodontics, and interactive dental education.",
+    "location": "Karnataka, India",
+    "cvUrl": "https://drameet.github.io/",
+    "githubUsername": "drameet",
+    "email": "drameetr@gmail.com",
+    "phone": "+91 94491 78397",
+    "phoneHref": "+919449178397",
+    "whatsappUrl": "https://wa.me/919449178397",
+    "linkedinUrl": "https://www.linkedin.com/in/ameet-vaman-phd-314bbb94",
+    "orcidUrl": "",
+    "scholarUrl": "",
+    "pubmedUrl": ""
+  },
+  "about": [
+    "Professor of Orthodontics and Dentofacial Orthopedics with 18+ years of academic, clinical, and research leadership. Author of 50+ peer-reviewed publications (including multiple Q1 articles and four American Journal of Orthodontics & Dentofacial Orthopedics cover features), international invited speaker across WFO London, Taiwan, Indonesia, and Cambodia, and recipient of the 2026 Indian Dental Association Charaka National Award for Clinical Excellence in Orthodontics.",
+    "Certified in AI in Healthcare (IIIT Hyderabad, March 2026) and Founder of DENMED AI, building clinician-in-the-loop 3D diagnostic workflows, interactive biomechanical simulators, and hands-on AI training programs for dental educators and postgraduate trainees."
+  ],
+  "focusAreas": [
+    {
+      "title": "3D CBCT Diagnostics & Digital Dentistry",
+      "detail": "3D Slicer & Blender automation, smartphone LiDAR / TrueDepth scanning, 3D photogrammetry, and voxel-level periodontal ligament patency auditing."
+    },
+    {
+      "title": "Clinical Orthodontics & Biomechanics",
+      "detail": "Temporary Anchorage Devices (TADs), laser-accelerated tooth movement, cleft orthodontics, and surgical-orthodontic care."
+    },
+    {
+      "title": "AI in Healthcare & Education",
+      "detail": "Generative AI for research, 3D vision-language models, agentic clinical workflows, and full-day hands-on AI courses (10+ lectures in 2026)."
+    },
+    {
+      "title": "Editorial & Research Leadership",
+      "detail": "Editorial Board Member for BMC Oral Health (Springer Nature, Q1), Deep Science Publishing, and Section Editor for the Journal of the Indian Orthodontic Society."
+    }
+  ],
+  "awards": [
+    {
+      "year": "2026",
+      "title": "IDA National Award — Charaka for Clinical Excellence in Orthodontics 2026",
+      "detail": "Indian Dental Association · Conferred at Mumbai, October 17, 2026."
+    },
+    {
+      "year": "2026",
+      "title": "Shortlisted Team Lead — Startup Buildathon India 2026 (Bengaluru City Buildathon)",
+      "detail": "Google DeepMind × Google Cloud (powered by Hack2skill, Nasscom & Headstart) · Nov 20–21, 2026."
+    },
+    {
+      "year": "2025",
+      "title": "Indian Orthodontic Society (IOS) Student Research Grant (Guide)",
+      "detail": "Awarded to Dr. Uday Kiran — accuracy & reproducibility of smartphone LiDAR, TrueDepth, and 3D photogrammetry."
+    },
+    {
+      "year": "2025",
+      "title": "Featured Profile — IOS Times",
+      "detail": "Biography and achievement feature, Official Newsletter of the Indian Orthodontic Society (August 2025)."
+    },
+    {
+      "year": "2023",
+      "title": "Indian Orthodontic Society (IOS) Life Member Research Grant",
+      "detail": "National competitive research grant."
+    },
+    {
+      "year": "2018",
+      "title": "AAO Charley Schultz Award (PG Research Guide)",
+      "detail": "Awarded to Dr. Alissa Varella at the American Association of Orthodontists Annual Session (May 2018)."
+    },
+    {
+      "year": "2018",
+      "title": "AJODO Featured Research of the Month Video",
+      "detail": "Featured on ajodo.org, Facebook, and YouTube (October 2018) · 4× AJODO cover-page clinical features."
+    },
+    {
+      "year": "2017/18",
+      "title": "Guident Dental Academic Excellence — Most Proactive Senior Academician in Orthodontics",
+      "detail": "National academic award."
+    },
+    {
+      "year": "2016",
+      "title": "ICMR PG-Thesis Grant (Co-Investigator / Guide)",
+      "detail": "Indian Council of Medical Research, New Delhi · Grant No. 3/2/March-2016/PG-Thesis-HRD (25)."
+    }
+  ],
+  "editorial": [
+    "Editorial Board Member — BMC Oral Health (Springer Nature, Q1)",
+    "Editorial Board Member — Deep Science Publishing",
+    "Section Editor — Journal of the Indian Orthodontic Society (2017–present)",
+    "Former Associate Editor — Journal of the Asia Pacific Orthodontic Society (2012–2018)",
+    "Former Assistant Editor — RGUHS Journal of Dental Sciences (Govt. of Karnataka, 2018–2019)",
+    "Peer Reviewer — Scientific Reports (Q1), AJODO Clinical Companion (Q1), BMC Oral Health (Q1), Biomedical Engineering Online (Q1), Discover Applied Sciences (Q1), Progress in Orthodontics (Q1), APOS Trends in Orthodontics"
+  ],
+  "projects": [
+    {
+      "name": "DENMED AI Conversoft",
+      "category": "Surgical Planning Viewer",
+      "description": "Web-based orthognathic virtual surgical plan demo viewer built on public sample CBCT data.",
+      "liveUrl": "https://drameet.github.io/conversoft/",
+      "repoUrl": "https://github.com/drameet/conversoft"
+    },
+    {
+      "name": "Skull Atlas Interactive",
+      "category": "Interactive 3D Anatomy",
+      "description": "Interactive 3D craniofacial and skull anatomy teaching atlas for dental and orthodontic learners.",
+      "liveUrl": "",
+      "repoUrl": "https://github.com/drameet/skull-atlas"
+    },
+    {
+      "name": "Stomatognathic Physiology",
+      "category": "Biomechanical Simulation",
+      "description": "Interactive dynamic jaw mechanics and stomatognathic physiology simulator based on the Artisynth/Slim TK model.",
+      "liveUrl": "",
+      "repoUrl": "https://github.com/drameet/stomatognathic-physiology"
+    }
+  ],
+  "experience": [
+    {
+      "period": "Jun 2025 – Present",
+      "role": "Professor, Orthodontics & Dentofacial Orthopedics",
+      "organization": "RGUHS-affiliated Dental Teaching Institution",
+      "highlights": [
+        "Lead postgraduate and undergraduate orthodontic clinical training, thesis supervision, and research mentorship.",
+        "Serve on national and international journal editorial boards and scientific committees."
+      ]
+    },
+    {
+      "period": "Mar 2022 – May 2025",
+      "role": "Additional Professor",
+      "organization": "Orthodontics & Dentofacial Orthopedics",
+      "highlights": [
+        "Advanced 3D digital orthodontics, TAD biomechanics, cleft orthodontics, and AI-in-healthcare initiatives."
+      ]
+    },
+    {
+      "period": "Jan 2016 – Mar 2022",
+      "role": "Associate Professor",
+      "organization": "Orthodontics & Dentofacial Orthopedics",
+      "highlights": [
+        "Guided ICMR-funded and AAO Charley Schultz award-winning postgraduate research."
+      ]
+    },
+    {
+      "period": "Jun 2008 – Jan 2016",
+      "role": "Assistant Professor & Reader",
+      "organization": "Orthodontics & Dentofacial Orthopedics",
+      "highlights": [
+        "Established digital clinical documentation, research methodology training, and early Q1 publication record."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "year": "Mar 2026",
+      "degree": "Certification — AI in Healthcare",
+      "institution": "International Institute of Information Technology, Hyderabad (IIIT-H)",
+      "detail": ""
+    },
+    {
+      "year": "Ongoing",
+      "degree": "Ph.D. (Registered)",
+      "institution": "Orthodontics & Craniofacial Research",
+      "detail": ""
+    },
+    {
+      "year": "2008",
+      "degree": "M.D.S. — Orthodontics & Dentofacial Orthopedics",
+      "institution": "Rajiv Gandhi University of Health Sciences (RGUHS), Bengaluru",
+      "detail": ""
+    },
+    {
+      "year": "2002",
+      "degree": "B.D.S. — Bachelor of Dental Surgery",
+      "institution": "Rajiv Gandhi University of Health Sciences (RGUHS), Bengaluru",
+      "detail": ""
+    }
+  ],
+  "publications": [
+    {
+      "citation": "Patil S, Basavaraddi SM, Revankar AV, Naik RD, Naik B. Three dimensional assessment of condylar morphology, position, and joint spaces in different jaw base divergences: A cone-beam computed tomography study. APOS Trends Orthod. 2025;15:147-157.",
+      "pmid": "",
+      "doi": "10.25259/APOS_271_2023",
+      "openAccessUrl": ""
+    },
+    {
+      "citation": "Kumari A, Revankar AV. Identification and quantitative assessment of human dehydroepiandrosterone sulphate in saliva and its co-relation with skeletal age. J Contemp Orthod. 2025;9(3):334-338.",
+      "pmid": "",
+      "doi": "10.18231/j.jco.v.9.i.3.7",
+      "openAccessUrl": ""
+    },
+    {
+      "citation": "Patil S, Basavaraddi SM, Revankar AV, Naik R, Desai A, Naik B. Comparative evaluation of relapse after LeFort I osteotomy in cleft palate and non-cleft individuals: a longitudinal study. Cureus. 2024;16:e52298.",
+      "pmid": "38357082",
+      "doi": "10.7759/cureus.52298",
+      "openAccessUrl": "https://doi.org/10.7759/cureus.52298"
+    },
+    {
+      "citation": "Bhat SS, Revankar AV, Naik RD. Human salivary concentrations of brain derived neurotrophic factor correlates with subjective pain intensity associated with initial orthodontic therapy. Sci Rep. 2023;13:1752.",
+      "pmid": "36720924",
+      "doi": "10.1038/s41598-023-28466-7",
+      "openAccessUrl": "https://doi.org/10.1038/s41598-023-28466-7"
+    },
+    {
+      "citation": "Varella AM, Revankar AV, Patil AK. Low-level laser therapy increases interleukin-1β in gingival crevicular fluid and enhances the rate of orthodontic tooth movement. Am J Orthod Dentofacial Orthop. 2018;154(4):535-544.",
+      "pmid": "30268264",
+      "doi": "10.1016/j.ajodo.2018.01.012",
+      "openAccessUrl": ""
+    },
+    {
+      "citation": "Chugh T, Ganeshkar SV, Revankar AV, Jain AK. Quantitative assessment of interradicular bone density in the maxilla and mandible: implications in clinical orthodontics. Prog Orthod. 2013;14:38.",
+      "pmid": "24325883",
+      "doi": "10.1186/2196-1042-14-38",
+      "openAccessUrl": "https://doi.org/10.1186/2196-1042-14-38"
+    },
+    {
+      "citation": "Garg A, Revankar AV. Spina bifida and dental care: key clinical issues. J Calif Dent Assoc. 2012;40(11):861-869.",
+      "pmid": "23270130",
+      "doi": "",
+      "openAccessUrl": ""
+    },
+    {
+      "citation": "Gandedkar NH, Revankar AV, Ganeshkar SV. Correction of a severe skeletal Class II occlusion with a fixed functional appliance anchored on mini-implants: a patient report. World J Orthod. 2010;11(4):369-379.",
+      "pmid": "21491004",
+      "doi": "",
+      "openAccessUrl": ""
+    },
+    {
+      "citation": "Revankar AV, Gandedkar NH. Effective communication in the cyberage. Am J Orthod Dentofacial Orthop. 2010;137(5):712-714.",
+      "pmid": "20451793",
+      "doi": "10.1016/j.ajodo.2009.10.034",
+      "openAccessUrl": ""
+    },
+    {
+      "citation": "Revankar AV, Gandedkar NH, Ganeshkar SV. WiPics: wireless and beyond. Am J Orthod Dentofacial Orthop. 2010;137(1):147-149.",
+      "pmid": "20122442",
+      "doi": "10.1016/j.ajodo.2008.12.019",
+      "openAccessUrl": ""
+    },
+    {
+      "citation": "Revankar AV, Gandedkar NH, Ganeshkar SV. \"Oops, I deleted it\"—a solution for recovering deleted or reformatted digital images from memory cards. Am J Orthod Dentofacial Orthop. 2009;135(6):820-822.",
+      "pmid": "19524843",
+      "doi": "10.1016/j.ajodo.2008.09.027",
+      "openAccessUrl": ""
+    }
+  ],
+  "speaking": [
+    {
+      "year": "Nov 2026",
+      "title": "AI Tools in Research: From Literature Search to Manuscript Preparation",
+      "event": "Journal of the Indian Orthodontic Society (JIOS) Symposium & Train-the-Trainers Workshop",
+      "location": "Virtual"
+    },
+    {
+      "year": "Oct 2026",
+      "title": "AI in Orthodontics & Full-Day Hands-On AI in Dentistry",
+      "event": "Mangalore Orthodontic Study Group & A.J. Institute of Dental Sciences",
+      "location": "Mangalore"
+    },
+    {
+      "year": "2026",
+      "title": "Agentic AI in Dentistry",
+      "event": "IEEE Bangalore MedTech Conclave 2026",
+      "location": "Bengaluru"
+    },
+    {
+      "year": "Jul 2026",
+      "title": "AI in Dentistry — Train-the-Trainers Hands-On",
+      "event": "Vishnu Dental College",
+      "location": "Bhimavaram"
+    },
+    {
+      "year": "Apr 2026",
+      "title": "The AI-Augmented Orthodontist",
+      "event": "Seema Dental College & Hospital",
+      "location": "Rishikesh"
+    },
+    {
+      "year": "Feb 2026",
+      "title": "Hands-On Artificial Intelligence in Orthodontics",
+      "event": "Madhya Pradesh Orthodontic Study Group",
+      "location": "Indore"
+    },
+    {
+      "year": "Nov 2025",
+      "title": "Keynote: Artificial Intelligence in Orthodontics — The Age of Prediction",
+      "event": "59th Indian Orthodontic Conference",
+      "location": "India"
+    },
+    {
+      "year": "Feb 2025",
+      "title": "Clinical & Research Applications of AI for Postgraduates (Hands-On)",
+      "event": "28th IOS PG Convention",
+      "location": "New Delhi"
+    },
+    {
+      "year": "Mar 2019",
+      "title": "LASERs in Orthodontics",
+      "event": "Clinical Orthodontic Symposium, University of Puthisastra",
+      "location": "Phnom Penh, Cambodia"
+    },
+    {
+      "year": "Sep 2015",
+      "title": "Mini-Implants — Dark Side of the New Age Wonder",
+      "event": "World Federation of Orthodontists (WFO) International Orthodontic Congress",
+      "location": "London, UK"
+    }
+  ],
+  "skills": [
+    "Orthodontic Biomechanics",
+    "TADs & Surgical Orthodontics",
+    "Laser-Accelerated Tooth Movement",
+    "3D CBCT & Radiomics",
+    "3D Slicer & Python",
+    "Blender Automation",
+    "LiDAR & 3D Photogrammetry",
+    "Healthcare AI (IIIT-H)",
+    "Agentic AI Workflows",
+    "Interactive Web Education",
+    "Journal Editing & Peer Review",
+    "PG Research Mentorship"
+  ],
+  "memberships": [
+    "Fellow, World Federation of Orthodontists (WFO) — Reg. No. 002017560I",
+    "Life Member, Indian Orthodontic Society (IOS) — Reg. No. LM-1718",
+    "Registered Dentist & Orthodontist, Karnataka State Dental Council (KSDC / DCI) — Reg. No. 14587-A"
+  ],
+  "bookChapter": "Revankar AV. Chapter 2: Data management and effective communication for the contemporary orthodontist. In: Krishnan V, Davidovitch Z, editors. Integrated Clinical Orthodontics. West Sussex, UK: Wiley-Blackwell; 2012. p. 15–35.",
+  "updatedAt": "2026-12-26"
+}

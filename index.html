@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#061428" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Prof. Ameet V. Revankar | Curriculum Vitae — DENMED AI</title>
+  <meta name="description" content="Official online Curriculum Vitae of Prof. Ameet V. Revankar, Professor, Orthodontics &amp; Dentofacial Orthopedics | DENMED AI." />
+  <style>
+    :root {
+      --navy: #061428;
+      --navy-soft: #0f2544;
+      --accent: #0891b2;
+      --accent-soft: #e0f2fe;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --radius: 12px;
+      --max: 980px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Top Sticky Contact Strip */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(6, 20, 40, 0.96);
+      backdrop-filter: blur(8px);
+      color: #e2e8f0;
+      padding: calc(0.55rem + env(safe-area-inset-top)) 1rem 0.55rem;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+    }
+
+    .topbar-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+    }
+
+    .contact-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem 0.75rem;
+      font-size: 0.75rem;
+    }
+
+    .contact-strip a {
+      color: #e2e8f0;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .contact-strip a:hover { color: #67e8f9; text-decoration: none; }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.18rem 0.65rem;
+      border-radius: 999px;
+      border: 1px solid rgba(103, 232, 249, 0.45);
+      background: rgba(6, 182, 212, 0.16);
+      color: #a5f3fc;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      font-size: 0.8rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a { color: #cbd5e1; white-space: nowrap; }
+    .nav-links a:hover { color: #ffffff; text-decoration: none; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(155deg, var(--navy) 0%, var(--navy-soft) 100%);
+      color: #ffffff;
+      padding: 3rem 1rem 2.75rem;
+      border-bottom: 3px solid var(--accent);
+    }
+
+    .hero-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.5rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #67e8f9;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.85rem);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-role {
+      margin: 0.5rem 0 1rem;
+      font-size: clamp(1rem, 2.2vw, 1.2rem);
+      color: #cbd5e1;
+      font-weight: 500;
+    }
+
+    .hero-tagline {
+      margin: 0;
+      max-width: 68ch;
+      color: #e2e8f0;
+      font-size: 0.98rem;
+    }
+
+    .hero-actions {
+      margin-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0.6rem 1.15rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn-primary {
+      background: #06b6d4;
+      color: #061428;
+    }
+    .btn-primary:hover { background: #22d3ee; text-decoration: none; }
+
+    .btn-outline {
+      background: transparent;
+      color: #ffffff;
+      border-color: rgba(226, 232, 240, 0.35);
+    }
+    .btn-outline:hover { background: rgba(255, 255, 255, 0.08); text-decoration: none; }
+
+    .academic-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1rem;
+      margin-top: 1.25rem;
+      font-size: 0.82rem;
+    }
+    .academic-links a { color: #a5f3fc; }
+
+    /* Main Content */
+    main {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 2rem 1rem calc(3rem + env(safe-area-inset-bottom));
+    }
+
+    section {
+      margin-bottom: 2.6rem;
+      scroll-margin-top: 5.5rem;
+    }
+
+    .section-title {
+      margin: 0 0 1rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 1.5px solid var(--line);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.35rem;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .about-text p {
+      margin: 0 0 0.85rem;
+      color: var(--muted);
+      max-width: 78ch;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.9rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.9rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.05rem 1.15rem;
+    }
+
+    .card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1rem;
+      color: var(--navy);
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .tag {
+      display: inline-block;
+      margin-bottom: 0.45rem;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.16rem 0.5rem;
+      border-radius: 999px;
+    }
+
+    .link-row {
+      margin-top: 0.8rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .pill-link {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.28rem 0.65rem;
+      border-radius: 6px;
+      background: var(--navy);
+      color: #ffffff;
+    }
+    .pill-link.ghost {
+      background: #ffffff;
+      color: var(--navy);
+      border: 1px solid var(--line);
+    }
+    .pill-link:hover { opacity: 0.9; text-decoration: none; }
+
+    /* Timeline & Rows */
+    .timeline-item, .edu-row, .speak-row {
+      display: grid;
+      grid-template-columns: 150px minmax(0, 1fr);
+      gap: 0.5rem 1.25rem;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .timeline-item:last-child, .edu-row:last-child, .speak-row:last-child { border-bottom: none; }
+
+    .timeline-period, .edu-year, .speak-year {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .timeline-body h3 { margin: 0; font-size: 1rem; color: var(--navy); }
+    .timeline-body .org { margin: 0.1rem 0 0.45rem; font-size: 0.9rem; font-weight: 500; color: var(--accent); }
+    .timeline-body ul { margin: 0; padding-left: 1.15rem; font-size: 0.9rem; color: var(--muted); }
+    .timeline-body li { margin-bottom: 0.25rem; }
+
+    .edu-body, .speak-body { display: flex; flex-direction: column; gap: 0.1rem; }
+    .edu-body strong, .speak-body strong { font-size: 0.96rem; color: var(--navy); }
+    .edu-body span, .speak-body span { font-size: 0.88rem; color: var(--muted); }
+
+    /* Publications */
+    .pub-list { list-style: none; margin: 0; padding: 0; }
+    .pub-item {
+      display: flex;
+      gap: 0.65rem;
+      padding: 0.7rem 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.9rem;
+    }
+    .pub-item:last-child { border-bottom: none; }
+    .pub-num { font-weight: 700; color: var(--accent); min-width: 1.5rem; font-variant-numeric: tabular-nums; }
+    .pub-body p { margin: 0; color: var(--ink); }
+    .pub-meta { margin-top: 0.3rem; display: flex; flex-wrap: wrap; gap: 0.6rem; font-size: 0.78rem; }
+    .oa-badge {
+      background: #dcfce7;
+      color: #166534;
+      padding: 0.1rem 0.45rem;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    /* Skills */
+    .skill-wrap { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .skill-chip {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0.32rem 0.8rem;
+      font-size: 0.84rem;
+      color: var(--ink);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--line);
+      background: var(--surface);
+      padding: 1.5rem 1rem calc(1.5rem + env(safe-area-inset-bottom));
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .footer-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 760px) {
+      .grid-3 { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .timeline-item, .edu-row, .speak-row { grid-template-columns: 1fr; gap: 0.2rem; }
+      .hero { padding: 2.2rem 1rem 2rem; }
+    }
+
+    /* Executive Print-to-PDF CV Stylesheet */
+    @media print {
+      @page { size: A4; margin: 14mm 14mm 16mm; }
+      body { background: #ffffff; color: #000000; font-size: 10pt; line-height: 1.42; }
+      .topbar, .hero-actions, .nav-links { display: none !important; }
+      .hero {
+        background: #ffffff !important;
+        color: #061428 !important;
+        padding: 0 0 10pt !important;
+        border-bottom: 2px solid #061428 !important;
+      }
+      .eyebrow, .hero-role, .hero-tagline { color: #1e293b !important; }
+      .academic-links a { color: #0891b2 !important; }
+      main { padding: 12pt 0 0 !important; }
+      section { margin-bottom: 14pt !important; break-inside: avoid; }
+      .card { border: 1px solid #cbd5e1; padding: 8pt 10pt; break-inside: avoid; }
+      .grid-2 { grid-template-columns: 1fr 1fr !important; }
+      .grid-3 { grid-template-columns: 1fr 1fr 1fr !important; }
+      .timeline-item, .edu-row, .speak-row { grid-template-columns: 110pt 1fr !important; padding: 5pt 0; }
+      footer { border-top: 1px solid #cbd5e1; padding: 8pt 0 0 !important; background: #fff !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="contact-strip">
+        <a href="https://www.linkedin.com/in/ameet-vaman-phd-314bbb94" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <rect width="24" height="24" rx="4" fill="#0A66C2" />
+            <path fill="#fff" d="M6.94 9.5H4.3V19h2.64V9.5zM5.62 5.1a1.53 1.53 0 1 0 0 3.06 1.53 1.53 0 0 0 0-3.06zM19.7 13.6c0-2.6-1.39-4.32-3.73-4.32-1.27 0-2.13.62-2.5 1.27V9.5h-2.53V19h2.64v-5.02c0-1.3.25-2.55 1.86-2.55 1.58 0 1.6 1.48 1.6 2.63V19h2.66v-5.4z" />
+          </svg>
+        </a>
+        <a href="mailto:drameetr@gmail.com">drameetr@gmail.com</a>
+        <a href="tel:+919449178397">+91 94491 78397</a>
+        <span class="brand-pill">DENMED AI</span>
+      </div>
+      <nav class="nav-links" aria-label="CV sections">
+        <a href="#awards">Awards</a>
+        <a href="#projects">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <a href="#speaking">Speaking</a>
+        <a href="#education">Education</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Curriculum Vitae &middot; DENMED AI</p>
+      <h1>Prof. Ameet V. Revankar</h1>
+      <p class="hero-role">Professor, Orthodontics &amp; Dentofacial Orthopedics</p>
+      <p class="hero-tagline">Clinician, Educator, and AI-in-Healthcare Innovator — advancing precision biomechanics, 3D CBCT diagnostics, laser-accelerated orthodontics, and interactive dental education.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" type="button" onclick="window.print()">Download PDF / Print CV</button>
+        <a class="btn btn-outline" href="mailto:drameetr@gmail.com">Email Me</a>
+        <a class="btn btn-outline" href="https://wa.me/919449178397" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+      <div class="academic-links"><a href="https://github.com/drameet" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div>
+  </section>
+
+  <main>
+    <section id="about" class="about-text">
+      <h2 class="section-title">Profile</h2>
+      <p>Professor of Orthodontics and Dentofacial Orthopedics with 18+ years of academic, clinical, and research leadership. Author of 50+ peer-reviewed publications (including multiple Q1 articles and four American Journal of Orthodontics &amp; Dentofacial Orthopedics cover features), international invited speaker across WFO London, Taiwan, Indonesia, and Cambodia, and recipient of the 2026 Indian Dental Association Charaka National Award for Clinical Excellence in Orthodontics.</p>
+<p>Certified in AI in Healthcare (IIIT Hyderabad, March 2026) and Founder of DENMED AI, building clinician-in-the-loop 3D diagnostic workflows, interactive biomechanical simulators, and hands-on AI training programs for dental educators and postgraduate trainees.</p>
+    </section>
+
+    <section id="focus">
+      <h2 class="section-title">Core Focus Areas</h2>
+      <div class="grid-2">
+        
+        <article class="card focus-card">
+          <h3>3D CBCT Diagnostics &amp; Digital Dentistry</h3>
+          <p>3D Slicer &amp; Blender automation, smartphone LiDAR / TrueDepth scanning, 3D photogrammetry, and voxel-level periodontal ligament patency auditing.</p>
+        </article>
+
+        <article class="card focus-card">
+          <h3>Clinical Orthodontics &amp; Biomechanics</h3>
+          <p>Temporary Anchorage Devices (TADs), laser-accelerated tooth movement, cleft orthodontics, and surgical-orthodontic care.</p>
+        </article>
+
+        <article class="card focus-card">
+          <h3>AI in Healthcare &amp; Education</h3>
+          <p>Generative AI for research, 3D vision-language models, agentic clinical workflows, and full-day hands-on AI courses (10+ lectures in 2026).</p>
+        </article>
+
+        <article class="card focus-card">
+          <h3>Editorial &amp; Research Leadership</h3>
+          <p>Editorial Board Member for BMC Oral Health (Springer Nature, Q1), Deep Science Publishing, and Section Editor for the Journal of the Indian Orthodontic Society.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="awards">
+      <h2 class="section-title">Awards, Grants &amp; Recognitions</h2>
+      <div class="card">
+        
+        <div class="edu-row">
+          <div class="edu-year">2026</div>
+          <div class="edu-body">
+            <strong>IDA National Award — Charaka for Clinical Excellence in Orthodontics 2026</strong>
+            <span>Indian Dental Association · Conferred at Mumbai, October 17, 2026.</span>
+          </div>
+        </div>
+
+        <div class="edu-row">
+          <div class="edu-year">2026</div>
+          <div class="edu-body">
+            <strong>Shortlisted Team Lead — Startup Buildathon India 2026 (Bengaluru City Buildathon)</strong>
+            <span>Google DeepMind × Google Cloud (powered by Hack2skill, Nasscom &amp; Headstart) · Nov 20–21, 2026.</span>
+          </div>
+        </div>
+
+        <div class="edu-row">
+          <div class="edu-year">2025</div>
+          <div class="edu-body">
+            <strong>Indian Orthodontic Society (IOS) Student Research Grant (Guide)</strong>
+            <span>Awarded to Dr. Uday Kiran — accuracy &amp; reproducibility of smartphone LiDAR, TrueDepth, and 3D photogrammetry.</span>
+          </div>
+        </div>
+
+        <div class="edu-row">
+          <div class="edu-year">2025</div>
+          <div class="edu-body">
+            <strong>Featured Profile — IOS Times</strong>
+            <span>Biography and achievement feature, Official Newsletter of the Indian Orthodontic Society (August 2025).</span>
+          </div>
+        </div>
+
+        <div class="edu-row">
+          <div class="edu-year">2023</div>
+          <div class="edu-body">
+            <strong>Indian Orthodontic Society (IOS) Life Member Research Grant</strong>
+            <span>National competitive research grant.</span>
+          </div>
+        </div>
+
+        <div class="edu-row">
+          <div class="edu-year">2018</div>
+          <div class="edu-body">
+            <strong>AAO Charley Schultz Award (PG Research Guide)</strong>
+            <span>Awarded to Dr. Alissa Varella at the American Association of Orthodontists Annual Session (May 2018).</span>
+          </div>
+        </div>
+
+        <div class="edu-row">
+          <div class="edu-year">2018</div>
+          <div class="edu-body">
+            <strong>AJODO Featured Research of the Month Video</strong>
+            <span>Featured on ajodo.org, Facebook, and YouTube (October 2018) · 4× AJODO cover-page clinical features.</span>
+          </div>
+        </div>
+
+        <div class="edu-row">
+          <div class="edu-year">2017/18</div>
+          <div class="edu-body">
+            <strong>Guident Dental Academic Excellence — Most Proactive Senior Academician in Orthodontics</strong>
+            <span>National academic award.</span>
+          </div>
+        </div>
+
+        <div class="edu-row">
+          <div class="edu-year">2016</div>
+          <div class="edu-body">
+            <strong>ICMR PG-Thesis Grant (Co-Investigator / Guide)</strong>
+            <span>Indian Council of Medical Research, New Delhi · Grant No. 3/2/March-2016/PG-Thesis-HRD (25).</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">Selected Digital Tools &amp; Open Projects</h2>
+      <div class="grid-3">
+        
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="tag">Surgical Planning Viewer</span>
+          </div>
+          <h3>DENMED AI Conversoft</h3>
+          <p>Web-based orthognathic virtual surgical plan demo viewer built on public sample CBCT data.</p>
+          <div class="link-row"><a class="pill-link" href="https://drameet.github.io/conversoft/" target="_blank" rel="noopener noreferrer">Live App</a><a class="pill-link ghost" href="https://github.com/drameet/conversoft" target="_blank" rel="noopener noreferrer">Source</a></div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="tag">Interactive 3D Anatomy</span>
+          </div>
+          <h3>Skull Atlas Interactive</h3>
+          <p>Interactive 3D craniofacial and skull anatomy teaching atlas for dental and orthodontic learners.</p>
+          <div class="link-row"><a class="pill-link ghost" href="https://github.com/drameet/skull-atlas" target="_blank" rel="noopener noreferrer">Source</a></div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="tag">Biomechanical Simulation</span>
+          </div>
+          <h3>Stomatognathic Physiology</h3>
+          <p>Interactive dynamic jaw mechanics and stomatognathic physiology simulator based on the Artisynth/Slim TK model.</p>
+          <div class="link-row"><a class="pill-link ghost" href="https://github.com/drameet/stomatognathic-physiology" target="_blank" rel="noopener noreferrer">Source</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2 class="section-title">Academic &amp; Leadership Experience</h2>
+      <div class="card">
+        
+        <div class="timeline-item">
+          <div class="timeline-period">Jun 2025 – Present</div>
+          <div class="timeline-body">
+            <h3>Professor, Orthodontics &amp; Dentofacial Orthopedics</h3>
+            <p class="org">RGUHS-affiliated Dental Teaching Institution</p>
+            <ul>
+              <li>Lead postgraduate and undergraduate orthodontic clinical training, thesis supervision, and research mentorship.</li>
+<li>Serve on national and international journal editorial boards and scientific committees.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-period">Mar 2022 – May 2025</div>
+          <div class="timeline-body">
+            <h3>Additional Professor</h3>
+            <p class="org">Orthodontics &amp; Dentofacial Orthopedics</p>
+            <ul>
+              <li>Advanced 3D digital orthodontics, TAD biomechanics, cleft orthodontics, and AI-in-healthcare initiatives.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-period">Jan 2016 – Mar 2022</div>
+          <div class="timeline-body">
+            <h3>Associate Professor</h3>
+            <p class="org">Orthodontics &amp; Dentofacial Orthopedics</p>
+            <ul>
+              <li>Guided ICMR-funded and AAO Charley Schultz award-winning postgraduate research.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-period">Jun 2008 – Jan 2016</div>
+          <div class="timeline-body">
+            <h3>Assistant Professor &amp; Reader</h3>
+            <p class="org">Orthodontics &amp; Dentofacial Orthopedics</p>
+            <ul>
+              <li>Established digital clinical documentation, research methodology training, and early Q1 publication record.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2 class="section-title">Selected Peer-Reviewed Publications (Verified PubMed / DOI)</h2>
+      <div class="card">
+        <ol class="pub-list">
+          
+        <li class="pub-item">
+          <span class="pub-num">1.</span>
+          <div class="pub-body">
+            <p>Patil S, Basavaraddi SM, Revankar AV, Naik RD, Naik B. Three dimensional assessment of condylar morphology, position, and joint spaces in different jaw base divergences: A cone-beam computed tomography study. APOS Trends Orthod. 2025;15:147-157.</p>
+            <div class="pub-meta"><a href="https://doi.org/10.25259/APOS_271_2023" target="_blank" rel="noopener noreferrer">DOI: 10.25259/APOS_271_2023</a></div>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <span class="pub-num">2.</span>
+          <div class="pub-body">
+            <p>Kumari A, Revankar AV. Identification and quantitative assessment of human dehydroepiandrosterone sulphate in saliva and its co-relation with skeletal age. J Contemp Orthod. 2025;9(3):334-338.</p>
+            <div class="pub-meta"><a href="https://doi.org/10.18231/j.jco.v.9.i.3.7" target="_blank" rel="noopener noreferrer">DOI: 10.18231/j.jco.v.9.i.3.7</a></div>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <span class="pub-num">3.</span>
+          <div class="pub-body">
+            <p>Patil S, Basavaraddi SM, Revankar AV, Naik R, Desai A, Naik B. Comparative evaluation of relapse after LeFort I osteotomy in cleft palate and non-cleft individuals: a longitudinal study. Cureus. 2024;16:e52298.</p>
+            <div class="pub-meta"><a href="https://pubmed.ncbi.nlm.nih.gov/38357082/" target="_blank" rel="noopener noreferrer">PMID: 38357082</a> <a href="https://doi.org/10.7759/cureus.52298" target="_blank" rel="noopener noreferrer">DOI: 10.7759/cureus.52298</a> <a class="oa-badge" href="https://doi.org/10.7759/cureus.52298" target="_blank" rel="noopener noreferrer">Open Access</a></div>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <span class="pub-num">4.</span>
+          <div class="pub-body">
+            <p>Bhat SS, Revankar AV, Naik RD. Human salivary concentrations of brain derived neurotrophic factor correlates with subjective pain intensity associated with initial orthodontic therapy. Sci Rep. 2023;13:1752.</p>
+            <div class="pub-meta"><a href="https://pubmed.ncbi.nlm.nih.gov/36720924/" target="_blank" rel="noopener noreferrer">PMID: 36720924</a> <a href="https://doi.org/10.1038/s41598-023-28466-7" target="_blank" rel="noopener noreferrer">DOI: 10.1038/s41598-023-28466-7</a> <a class="oa-badge" href="https://doi.org/10.1038/s41598-023-28466-7" target="_blank" rel="noopener noreferrer">Open Access</a></div>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <span class="pub-num">5.</span>
+          <div class="pub-body">
+            <p>Varella AM, Revankar AV, Patil AK. Low-level laser therapy increases interleukin-1β in gingival crevicular fluid and enhances the rate of orthodontic tooth movement. Am J Orthod Dentofacial Orthop. 2018;154(4):535-544.</p>
+            <div class="pub-meta"><a href="https://pubmed.ncbi.nlm.nih.gov/30268264/" target="_blank" rel="noopener noreferrer">PMID: 30268264</a> <a href="https://doi.org/10.1016/j.ajodo.2018.01.012" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.ajodo.2018.01.012</a></div>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <span class="pub-num">6.</span>
+          <div class="pub-body">
+            <p>Chugh T, Ganeshkar SV, Revankar AV, Jain AK. Quantitative assessment of interradicular bone density in the maxilla and mandible: implications in clinical orthodontics. Prog Orthod. 2013;14:38.</p>
+            <div class="pub-meta"><a href="https://pubmed.ncbi.nlm.nih.gov/24325883/" target="_blank" rel="noopener noreferrer">PMID: 24325883</a> <a href="https://doi.org/10.1186/2196-1042-14-38" target="_blank" rel="noopener noreferrer">DOI: 10.1186/2196-1042-14-38</a> <a class="oa-badge" href="https://doi.org/10.1186/2196-1042-14-38" target="_blank" rel="noopener noreferrer">Open Access</a></div>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <span class="pub-num">7.</span>
+          <div class="pub-body">
+            <p>Garg A, Revankar AV. Spina bifida and dental care: key clinical issues. J Calif Dent Assoc. 2012;40(11):861-869.</p>
+            <div class="pub-meta"><a href="https://pubmed.ncbi.nlm.nih.gov/23270130/" target="_blank" rel="noopener noreferrer">PMID: 23270130</a></div>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <span class="pub-num">8.</span>
+          <div class="pub-body">
+            <p>Gandedkar NH, Revankar AV, Ganeshkar SV. Correction of a severe skeletal Class II occlusion with a fixed functional appliance anchored on mini-implants: a patient report. World J Orthod. 2010;11(4):369-379.</p>
+            <div class="pub-meta"><a href="https://pubmed.ncbi.nlm.nih.gov/21491004/" target="_blank" rel="noopener noreferrer">PMID: 21491004</a></div>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <span class="pub-num">9.</span>
+          <div class="pub-body">
+            <p>Revankar AV, Gandedkar NH. Effective communication in the cyberage. Am J Orthod Dentofacial Orthop. 2010;137(5):712-714.</p>
+            <div class="pub-meta"><a href="https://pubmed.ncbi.nlm.nih.gov/20451793/" target="_blank" rel="noopener noreferrer">PMID: 20451793</a> <a href="https://doi.org/10.1016/j.ajodo.2009.10.034" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.ajodo.2009.10.034</a></div>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <span class="pub-num">10.</span>
+          <div class="pub-body">
+            <p>Revankar AV, Gandedkar NH, Ganeshkar SV. WiPics: wireless and beyond. Am J Orthod Dentofacial Orthop. 2010;137(1):147-149.</p>
+            <div class="pub-meta"><a href="https://pubmed.ncbi.nlm.nih.gov/20122442/" target="_blank" rel="noopener noreferrer">PMID: 20122442</a> <a href="https://doi.org/10.1016/j.ajodo.2008.12.019" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.ajodo.2008.12.019</a></div>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <span class="pub-num">11.</span>
+          <div class="pub-body">
+            <p>Revankar AV, Gandedkar NH, Ganeshkar SV. &quot;Oops, I deleted it&quot;—a solution for recovering deleted or reformatted digital images from memory cards. Am J Orthod Dentofacial Orthop. 2009;135(6):820-822.</p>
+            <div class="pub-meta"><a href="https://pubmed.ncbi.nlm.nih.gov/19524843/" target="_blank" rel="noopener noreferrer">PMID: 19524843</a> <a href="https://doi.org/10.1016/j.ajodo.2008.09.027" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.ajodo.2008.09.027</a></div>
+          </div>
+        </li>
+        </ol>
+        <p style="margin:0.9rem 0 0;padding-top:0.7rem;border-top:1px solid var(--line);font-size:0.88rem;color:var(--muted);"><strong>Textbook Chapter:</strong> Revankar AV. Chapter 2: Data management and effective communication for the contemporary orthodontist. In: Krishnan V, Davidovitch Z, editors. Integrated Clinical Orthodontics. West Sussex, UK: Wiley-Blackwell; 2012. p. 15–35.</p>
+      </div>
+    </section>
+
+    <section id="editorial">
+      <h2 class="section-title">Editorial Boards &amp; Peer Review</h2>
+      <div class="card">
+        <ul style="margin:0;padding-left:1.2rem;font-size:0.9rem;color:var(--muted);">
+          <li>Editorial Board Member — BMC Oral Health (Springer Nature, Q1)</li>
+<li>Editorial Board Member — Deep Science Publishing</li>
+<li>Section Editor — Journal of the Indian Orthodontic Society (2017–present)</li>
+<li>Former Associate Editor — Journal of the Asia Pacific Orthodontic Society (2012–2018)</li>
+<li>Former Assistant Editor — RGUHS Journal of Dental Sciences (Govt. of Karnataka, 2018–2019)</li>
+<li>Peer Reviewer — Scientific Reports (Q1), AJODO Clinical Companion (Q1), BMC Oral Health (Q1), Biomedical Engineering Online (Q1), Discover Applied Sciences (Q1), Progress in Orthodontics (Q1), APOS Trends in Orthodontics</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="speaking">
+      <h2 class="section-title">Invited Lectures &amp; Speaking</h2>
+      <div class="card">
+        
+        <div class="speak-row">
+          <div class="speak-year">Nov 2026</div>
+          <div class="speak-body">
+            <strong>AI Tools in Research: From Literature Search to Manuscript Preparation</strong>
+            <span>Journal of the Indian Orthodontic Society (JIOS) Symposium &amp; Train-the-Trainers Workshop &middot; Virtual</span>
+          </div>
+        </div>
+
+        <div class="speak-row">
+          <div class="speak-year">Oct 2026</div>
+          <div class="speak-body">
+            <strong>AI in Orthodontics &amp; Full-Day Hands-On AI in Dentistry</strong>
+            <span>Mangalore Orthodontic Study Group &amp; A.J. Institute of Dental Sciences &middot; Mangalore</span>
+          </div>
+        </div>
+
+        <div class="speak-row">
+          <div class="speak-year">2026</div>
+          <div class="speak-body">
+            <strong>Agentic AI in Dentistry</strong>
+            <span>IEEE Bangalore MedTech Conclave 2026 &middot; Bengaluru</span>
+          </div>
+        </div>
+
+        <div class="speak-row">
+          <div class="speak-year">Jul 2026</div>
+          <div class="speak-body">
+            <strong>AI in Dentistry — Train-the-Trainers Hands-On</strong>
+            <span>Vishnu Dental College &middot; Bhimavaram</span>
+          </div>
+        </div>
+
+        <div class="speak-row">
+          <div class="speak-year">Apr 2026</div>
+          <div class="speak-body">
+            <strong>The AI-Augmented Orthodontist</strong>
+            <span>Seema Dental College &amp; Hospital &middot; Rishikesh</span>
+          </div>
+        </div>
+
+        <div class="speak-row">
+          <div class="speak-year">Feb 2026</div>
+          <div class="speak-body">
+            <strong>Hands-On Artificial Intelligence in Orthodontics</strong>
+            <span>Madhya Pradesh Orthodontic Study Group &middot; Indore</span>
+          </div>
+        </div>
+
+        <div class="speak-row">
+          <div class="speak-year">Nov 2025</div>
+          <div class="speak-body">
+            <strong>Keynote: Artificial Intelligence in Orthodontics — The Age of Prediction</strong>
+            <span>59th Indian Orthodontic Conference &middot; India</span>
+          </div>
+        </div>
+
+        <div class="speak-row">
+          <div class="speak-year">Feb 2025</div>
+          <div class="speak-body">
+            <strong>Clinical &amp; Research Applications of AI for Postgraduates (Hands-On)</strong>
+            <span>28th IOS PG Convention &middot; New Delhi</span>
+          </div>
+        </div>
+
+        <div class="speak-row">
+          <div class="speak-year">Mar 2019</div>
+          <div class="speak-body">
+            <strong>LASERs in Orthodontics</strong>
+            <span>Clinical Orthodontic Symposium, University of Puthisastra &middot; Phnom Penh, Cambodia</span>
+          </div>
+        </div>
+
+        <div class="speak-row">
+          <div class="speak-year">Sep 2015</div>
+          <div class="speak-body">
+            <strong>Mini-Implants — Dark Side of the New Age Wonder</strong>
+            <span>World Federation of Orthodontists (WFO) International Orthodontic Congress &middot; London, UK</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2 class="section-title">Education</h2>
+      <div class="card">
+        
+        <div class="edu-row">
+          <div class="edu-year">Mar 2026</div>
+          <div class="edu-body">
+            <strong>Certification — AI in Healthcare</strong>
+            <span>International Institute of Information Technology, Hyderabad (IIIT-H)</span>
+          </div>
+        </div>
+
+        <div class="edu-row">
+          <div class="edu-year">Ongoing</div>
+          <div class="edu-body">
+            <strong>Ph.D. (Registered)</strong>
+            <span>Orthodontics &amp; Craniofacial Research</span>
+          </div>
+        </div>
+
+        <div class="edu-row">
+          <div class="edu-year">2008</div>
+          <div class="edu-body">
+            <strong>M.D.S. — Orthodontics &amp; Dentofacial Orthopedics</strong>
+            <span>Rajiv Gandhi University of Health Sciences (RGUHS), Bengaluru</span>
+          </div>
+        </div>
+
+        <div class="edu-row">
+          <div class="edu-year">2002</div>
+          <div class="edu-body">
+            <strong>B.D.S. — Bachelor of Dental Surgery</strong>
+            <span>Rajiv Gandhi University of Health Sciences (RGUHS), Bengaluru</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Domains &amp; Technical Capabilities</h2>
+      <div class="skill-wrap">
+        <span class="skill-chip">Orthodontic Biomechanics</span>
+<span class="skill-chip">TADs &amp; Surgical Orthodontics</span>
+<span class="skill-chip">Laser-Accelerated Tooth Movement</span>
+<span class="skill-chip">3D CBCT &amp; Radiomics</span>
+<span class="skill-chip">3D Slicer &amp; Python</span>
+<span class="skill-chip">Blender Automation</span>
+<span class="skill-chip">LiDAR &amp; 3D Photogrammetry</span>
+<span class="skill-chip">Healthcare AI (IIIT-H)</span>
+<span class="skill-chip">Agentic AI Workflows</span>
+<span class="skill-chip">Interactive Web Education</span>
+<span class="skill-chip">Journal Editing &amp; Peer Review</span>
+<span class="skill-chip">PG Research Mentorship</span>
+      </div>
+    </section>
+
+    <section id="memberships">
+      <h2 class="section-title">Licensure &amp; Memberships</h2>
+      <div class="card">
+        <ul style="margin:0;padding-left:1.2rem;font-size:0.9rem;color:var(--muted);">
+          <li>Fellow, World Federation of Orthodontists (WFO) — Reg. No. 002017560I</li>
+<li>Life Member, Indian Orthodontic Society (IOS) — Reg. No. LM-1718</li>
+<li>Registered Dentist &amp; Orthodontist, Karnataka State Dental Council (KSDC / DCI) — Reg. No. 14587-A</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>&copy; 2026 Prof. Ameet V. Revankar &middot; DENMED AI</span>
+      <span>
+        <a href="mailto:drameetr@gmail.com">drameetr@gmail.com</a> &middot;
+        <a href="https://wa.me/919449178397" target="_blank" rel="noopener noreferrer">+91 94491 78397</a> &middot;
+        <a href="https://www.linkedin.com/in/ameet-vaman-phd-314bbb94" target="_blank" rel="noopener noreferrer">LinkedIn</a> &middot;
+        Updated 2026-12-26
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

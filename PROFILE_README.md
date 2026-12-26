@@ -1,0 +1,46 @@
+<!-- Auto-generated from data/cv.json — do not edit manually; run: node scripts/build.mjs -->
+
+<h1 align="center">Prof. Ameet V. Revankar</h1>
+<p align="center"><strong>Professor, Orthodontics & Dentofacial Orthopedics</strong> · <code>DENMED AI</code></p>
+<p align="center">[**View Full Online CV & Download PDF →**](https://drameet.github.io/)</p>
+<p align="center">[LinkedIn](https://www.linkedin.com/in/ameet-vaman-phd-314bbb94) · [Email](mailto:drameetr@gmail.com) · [WhatsApp](https://wa.me/919449178397)</p>
+
+---
+
+## About
+
+Professor of Orthodontics and Dentofacial Orthopedics with 18+ years of academic, clinical, and research leadership. Author of 50+ peer-reviewed publications (including multiple Q1 articles and four American Journal of Orthodontics & Dentofacial Orthopedics cover features), international invited speaker across WFO London, Taiwan, Indonesia, and Cambodia, and recipient of the 2026 Indian Dental Association Charaka National Award for Clinical Excellence in Orthodontics.
+
+Certified in AI in Healthcare (IIIT Hyderabad, March 2026) and Founder of DENMED AI, building clinician-in-the-loop 3D diagnostic workflows, interactive biomechanical simulators, and hands-on AI training programs for dental educators and postgraduate trainees.
+
+## Focus Areas
+
+- **3D CBCT Diagnostics & Digital Dentistry:** 3D Slicer & Blender automation, smartphone LiDAR / TrueDepth scanning, 3D photogrammetry, and voxel-level periodontal ligament patency auditing.
+- **Clinical Orthodontics & Biomechanics:** Temporary Anchorage Devices (TADs), laser-accelerated tooth movement, cleft orthodontics, and surgical-orthodontic care.
+- **AI in Healthcare & Education:** Generative AI for research, 3D vision-language models, agentic clinical workflows, and full-day hands-on AI courses (10+ lectures in 2026).
+- **Editorial & Research Leadership:** Editorial Board Member for BMC Oral Health (Springer Nature, Q1), Deep Science Publishing, and Section Editor for the Journal of the Indian Orthodontic Society.
+
+## Recent Highlights & Awards
+
+- **2026 — IDA National Award — Charaka for Clinical Excellence in Orthodontics 2026** (Indian Dental Association · Conferred at Mumbai, October 17, 2026.)
+- **2026 — Shortlisted Team Lead — Startup Buildathon India 2026 (Bengaluru City Buildathon)** (Google DeepMind × Google Cloud (powered by Hack2skill, Nasscom & Headstart) · Nov 20–21, 2026.)
+- **2025 — Indian Orthodontic Society (IOS) Student Research Grant (Guide)** (Awarded to Dr. Uday Kiran — accuracy & reproducibility of smartphone LiDAR, TrueDepth, and 3D photogrammetry.)
+- **2025 — Featured Profile — IOS Times** (Biography and achievement feature, Official Newsletter of the Indian Orthodontic Society (August 2025).)
+
+## Selected Tools & Projects
+
+| Project | Category | Summary | Links |
+| :--- | :--- | :--- | :--- |
+| **DENMED AI Conversoft** | Surgical Planning Viewer | Web-based orthognathic virtual surgical plan demo viewer built on public sample CBCT data. | [Live App](https://drameet.github.io/conversoft/) · [Repo](https://github.com/drameet/conversoft) |
+| **Skull Atlas Interactive** | Interactive 3D Anatomy | Interactive 3D craniofacial and skull anatomy teaching atlas for dental and orthodontic learners. | [Repo](https://github.com/drameet/skull-atlas) |
+| **Stomatognathic Physiology** | Biomechanical Simulation | Interactive dynamic jaw mechanics and stomatognathic physiology simulator based on the Artisynth/Slim TK model. | [Repo](https://github.com/drameet/stomatognathic-physiology) |
+
+## Capabilities
+
+`Orthodontic Biomechanics` · `TADs & Surgical Orthodontics` · `Laser-Accelerated Tooth Movement` · `3D CBCT & Radiomics` · `3D Slicer & Python` · `Blender Automation` · `LiDAR & 3D Photogrammetry` · `Healthcare AI (IIIT-H)` · `Agentic AI Workflows` · `Interactive Web Education` · `Journal Editing & Peer Review` · `PG Research Mentorship`
+
+---
+
+<p align="center">
+  <sub>drameetr@gmail.com · +91 94491 78397 · Updated 2026-12-26</sub>
+</p>
