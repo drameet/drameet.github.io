@@ -1,7 +1,12 @@
 <!-- Auto-generated from data/cv.json — do not edit manually; run: node scripts/build.mjs -->
 
+<p align="center">
+  <img src="https://drameet.github.io/assets/ameet-revankar.jpg" alt="Prof. Ameet V. Revankar" width="132" style="border-radius:50%;" />
+</p>
+
 <h1 align="center">Prof. Ameet V. Revankar</h1>
 <p align="center"><strong>Professor, Orthodontics & Dentofacial Orthopedics</strong> · <code>DENMED AI</code></p>
+<p align="center"><sub><strong>451</strong> Citations · <strong>h-index 11</strong> · <strong>i10-index 12</strong> · <strong>50+</strong> Publications</sub></p>
 <p align="center">[**View Full Online CV & Download PDF →**](https://drameet.github.io/)</p>
 <p align="center">[LinkedIn](https://www.linkedin.com/in/ameet-vaman-phd-314bbb94) · [Email](mailto:drameetr@gmail.com) · [WhatsApp](https://wa.me/919449178397)</p>
 
@@ -22,10 +27,10 @@ Certified in AI in Healthcare (IIIT Hyderabad, March 2026) and Founder of DENMED
 
 ## Recent Highlights & Awards
 
-- **2026 — IDA National Award — Charaka for Clinical Excellence in Orthodontics 2026** (Indian Dental Association · Conferred at Mumbai, October 17, 2026.)
-- **2026 — Shortlisted Team Lead — Startup Buildathon India 2026 (Bengaluru City Buildathon)** (Google DeepMind × Google Cloud (powered by Hack2skill, Nasscom & Headstart) · Nov 20–21, 2026.)
+- **Dec 2026 — Competitive Innovation Paper Award — 60th Indian Orthodontic Conference (IOC), New Delhi** (Clinical Innovation Competitive Paper (PCI) category · Indian Orthodontic Society (IOS).)
+- **Oct 2026 — IDA National Award — Charaka for Clinical Excellence in Orthodontics 2026** (Indian Dental Association · Conferred at Mumbai, October 17, 2026.)
+- **Nov 2026 — Shortlisted Team Lead — Startup Buildathon India 2026 (Bengaluru City Buildathon)** (Google DeepMind × Google Cloud (powered by Hack2skill, Nasscom & Headstart) · Nov 20–21, 2026.)
 - **2025 — Indian Orthodontic Society (IOS) Student Research Grant (Guide)** (Awarded to Dr. Uday Kiran — accuracy & reproducibility of smartphone LiDAR, TrueDepth, and 3D photogrammetry.)
-- **2025 — Featured Profile — IOS Times** (Biography and achievement feature, Official Newsletter of the Indian Orthodontic Society (August 2025).)
 
 ## Selected Tools & Projects
 

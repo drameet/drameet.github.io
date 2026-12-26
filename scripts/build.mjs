@@ -267,7 +267,36 @@ function buildHtml(data) {
     .hero-inner {
       max-width: var(--max);
       margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
     }
+
+    .hero-copy { flex: 1 1 auto; min-width: 0; }
+
+    .hero-photo {
+      flex: 0 0 auto;
+      width: 168px;
+      height: 168px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      background: #ffffff;
+      border: 3px solid rgba(103, 232, 249, 0.7);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .metrics-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.25rem;
+      margin-top: 1.1rem;
+      font-size: 0.84rem;
+      color: #cbd5e1;
+      font-variant-numeric: tabular-nums;
+    }
+    .metrics-strip strong { color: #ffffff; font-weight: 700; }
 
     .eyebrow {
       margin: 0 0 0.5rem;
@@ -519,6 +548,8 @@ function buildHtml(data) {
 
     /* Responsive */
     @media (max-width: 760px) {
+      .hero-inner { flex-direction: column-reverse; align-items: flex-start; gap: 1.25rem; }
+      .hero-photo { width: 112px; height: 112px; }
       .grid-3 { grid-template-columns: 1fr; }
       .grid-2 { grid-template-columns: 1fr; }
       .timeline-item, .edu-row, .speak-row { grid-template-columns: 1fr; gap: 0.2rem; }
@@ -536,6 +567,8 @@ function buildHtml(data) {
         padding: 0 0 10pt !important;
         border-bottom: 2px solid #061428 !important;
       }
+      .hero-photo { width: 78pt; height: 78pt; box-shadow: none !important; border: 1.5pt solid #061428 !important; }
+      .metrics-strip, .metrics-strip strong { color: #0f172a !important; }
       .eyebrow, .hero-role, .hero-tagline { color: #1e293b !important; }
       .academic-links a { color: #0891b2 !important; }
       main { padding: 12pt 0 0 !important; }
@@ -565,9 +598,9 @@ function buildHtml(data) {
       <nav class="nav-links" aria-label="CV sections">
         <a href="#awards">Awards</a>
         <a href="#projects">Work</a>
-        <a href="#experience">Experience</a>
-        <a href="#publications">Publications</a>
-        <a href="#speaking">Speaking</a>
+        <a href="#experience">Career</a>
+        <a href="#publications">Papers</a>
+        <a href="#speaking">Talks</a>
         <a href="#education">Education</a>
       </nav>
     </div>
@@ -575,16 +608,25 @@ function buildHtml(data) {
 
   <section class="hero">
     <div class="hero-inner">
-      <p class="eyebrow">Curriculum Vitae &middot; ${esc(profile.brand)}</p>
-      <h1>${esc(profile.name)}</h1>
-      <p class="hero-role">${esc(profile.role)}</p>
-      <p class="hero-tagline">${esc(profile.tagline)}</p>
-      <div class="hero-actions">
-        <button class="btn btn-primary" type="button" onclick="window.print()">Download PDF / Print CV</button>
-        <a class="btn btn-outline" href="mailto:${esc(profile.email)}">Email Me</a>
-        <a class="btn btn-outline" href="${esc(profile.whatsappUrl)}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <div class="hero-copy">
+        <p class="eyebrow">Curriculum Vitae &middot; ${esc(profile.brand)}</p>
+        <h1>${esc(profile.name)}</h1>
+        <p class="hero-role">${esc(profile.role)}</p>
+        <p class="hero-tagline">${esc(profile.tagline)}</p>
+        ${profile.metrics ? `<div class="metrics-strip">
+          <span><strong>${esc(profile.metrics.citations)}</strong> Citations</span>
+          <span><strong>h-index ${esc(profile.metrics.hIndex)}</strong></span>
+          <span><strong>i10-index ${esc(profile.metrics.i10Index)}</strong></span>
+          <span><strong>${esc(profile.metrics.publications)}</strong> Publications</span>
+        </div>` : ''}
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button" onclick="window.print()">Download PDF / Print CV</button>
+          <a class="btn btn-outline" href="mailto:${esc(profile.email)}">Email Me</a>
+          <a class="btn btn-outline" href="${esc(profile.whatsappUrl)}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+        ${academicLinks.length ? `<div class="academic-links">${academicLinks.join(' &middot; ')}</div>` : ''}
       </div>
-      ${academicLinks.length ? `<div class="academic-links">${academicLinks.join(' &middot; ')}</div>` : ''}
+      ${profile.photo ? `<img class="hero-photo" src="${esc(profile.photo)}" alt="${esc(profile.name)}" width="168" height="168" />` : ''}
     </div>
   </section>
 
@@ -722,9 +764,10 @@ function buildReadme(data) {
 
   return `<!-- Auto-generated from data/cv.json — do not edit manually; run: node scripts/build.mjs -->
 
+${profile.photoUrl ? `<p align="center">\n  <img src="${profile.photoUrl}" alt="${profile.name}" width="132" style="border-radius:50%;" />\n</p>\n` : ''}
 <h1 align="center">${profile.name}</h1>
 <p align="center"><strong>${profile.role}</strong> · <code>${profile.brand}</code></p>
-<p align="center">${cvLink}</p>
+${profile.metrics ? `<p align="center"><sub><strong>${profile.metrics.citations}</strong> Citations · <strong>h-index ${profile.metrics.hIndex}</strong> · <strong>i10-index ${profile.metrics.i10Index}</strong> · <strong>${profile.metrics.publications}</strong> Publications</sub></p>\n` : ''}<p align="center">${cvLink}</p>
 <p align="center">${socialBadges}</p>
 
 ---

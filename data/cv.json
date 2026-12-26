@@ -13,6 +13,14 @@
     "phoneHref": "+919449178397",
     "whatsappUrl": "https://wa.me/919449178397",
     "linkedinUrl": "https://www.linkedin.com/in/ameet-vaman-phd-314bbb94",
+    "photo": "assets/ameet-revankar.jpg",
+    "photoUrl": "https://drameet.github.io/assets/ameet-revankar.jpg",
+    "metrics": {
+      "citations": "451",
+      "hIndex": "11",
+      "i10Index": "12",
+      "publications": "50+"
+    },
     "orcidUrl": "",
     "scholarUrl": "",
     "pubmedUrl": ""
@@ -41,12 +49,17 @@
   ],
   "awards": [
     {
-      "year": "2026",
+      "year": "Dec 2026",
+      "title": "Competitive Innovation Paper Award — 60th Indian Orthodontic Conference (IOC), New Delhi",
+      "detail": "Clinical Innovation Competitive Paper (PCI) category · Indian Orthodontic Society (IOS)."
+    },
+    {
+      "year": "Oct 2026",
       "title": "IDA National Award — Charaka for Clinical Excellence in Orthodontics 2026",
       "detail": "Indian Dental Association · Conferred at Mumbai, October 17, 2026."
     },
     {
-      "year": "2026",
+      "year": "Nov 2026",
       "title": "Shortlisted Team Lead — Startup Buildathon India 2026 (Bengaluru City Buildathon)",
       "detail": "Google DeepMind × Google Cloud (powered by Hack2skill, Nasscom & Headstart) · Nov 20–21, 2026."
     },
@@ -248,6 +261,12 @@
   ],
   "speaking": [
     {
+      "year": "Dec 2026",
+      "title": "Course Director & Chief Mentor — Enhancing Orthodontic Practice with AI Assistance (4-hr Hands-On)",
+      "event": "60th Indian Orthodontic Conference (IOC)",
+      "location": "New Delhi"
+    },
+    {
       "year": "Nov 2026",
       "title": "AI Tools in Research: From Literature Search to Manuscript Preparation",
       "event": "Journal of the Indian Orthodontic Society (JIOS) Symposium & Train-the-Trainers Workshop",
@@ -258,6 +277,12 @@
       "title": "AI in Orthodontics & Full-Day Hands-On AI in Dentistry",
       "event": "Mangalore Orthodontic Study Group & A.J. Institute of Dental Sciences",
       "location": "Mangalore"
+    },
+    {
+      "year": "Jul–Aug 2026",
+      "title": "Keynote Speaker — IOS Innovation Conclave 2026",
+      "event": "ITS Dental College, Hospital & Research Centre (Indian Orthodontic Society)",
+      "location": "Greater Noida"
     },
     {
       "year": "2026",
