@@ -115,6 +115,12 @@
       "liveUrl": "https://orthomech-lab.vercel.app/"
     },
     {
+      "name": "DENMED AI VSP Lessons",
+      "category": "Surgical Planning Education",
+      "description": "Interactive virtual surgical planning (VSP) learning platform for orthognathic case preparation and training.",
+      "liveUrl": "https://vsp-lessons.pages.dev/"
+    },
+    {
       "name": "DENMED AI Conversoft",
       "category": "Surgical Planning Viewer",
       "description": "Web-based orthognathic virtual surgical plan demo viewer built on public sample CBCT data.",
@@ -131,30 +137,6 @@
       "category": "Dynamic Jaw Mechanics",
       "description": "Interactive stomatognathic physiology and mandibular biomechanics simulator.",
       "liveUrl": "https://drameet.github.io/stomatognathic-physiology/"
-    },
-    {
-      "name": "3D Airway OGS",
-      "category": "Airway Visualization",
-      "description": "Interactive 3D airway assessment and orthognathic surgery educational viewer.",
-      "liveUrl": "https://3dairwayogs.netlify.app/"
-    },
-    {
-      "name": "MARPE vs SARPE in Cleft Care",
-      "category": "Clinical Decision Support",
-      "description": "Interactive educational comparison of skeletal expansion modalities in cleft palate care.",
-      "liveUrl": "https://cleft-patient-marpe-vs-sarpe.netlify.app/"
-    },
-    {
-      "name": "Dental AI Review",
-      "category": "AI Education Hub",
-      "description": "Structured review portal exploring applied AI tools and workflows in dentistry.",
-      "liveUrl": "https://dentalaireview.netlify.app/"
-    },
-    {
-      "name": "OrthoCropper",
-      "category": "Clinical Utility",
-      "description": "Browser-based orthodontic clinical photography alignment and cropping utility.",
-      "liveUrl": "https://orthocropper.netlify.app/"
     },
     {
       "name": "Digital Contact Card",
