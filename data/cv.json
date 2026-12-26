@@ -109,25 +109,58 @@
   ],
   "projects": [
     {
+      "name": "OrthoMech Lab",
+      "category": "Interactive Biomechanics",
+      "description": "Phone-first interactive orthodontic biomechanics and loop-mechanics teaching simulator.",
+      "liveUrl": "https://orthomech-lab.vercel.app/"
+    },
+    {
       "name": "DENMED AI Conversoft",
       "category": "Surgical Planning Viewer",
       "description": "Web-based orthognathic virtual surgical plan demo viewer built on public sample CBCT data.",
-      "liveUrl": "https://drameet.github.io/conversoft/",
-      "repoUrl": "https://github.com/drameet/conversoft"
+      "liveUrl": "https://drameet.github.io/conversoft/"
     },
     {
       "name": "Skull Atlas Interactive",
-      "category": "Interactive 3D Anatomy",
-      "description": "Interactive 3D craniofacial and skull anatomy teaching atlas for dental and orthodontic learners.",
-      "liveUrl": "",
-      "repoUrl": "https://github.com/drameet/skull-atlas"
+      "category": "3D Craniofacial Anatomy",
+      "description": "Interactive 3D skull and craniofacial anatomy teaching atlas for dental and orthodontic learners.",
+      "liveUrl": "https://drameet.github.io/skull-atlas/"
     },
     {
       "name": "Stomatognathic Physiology",
-      "category": "Biomechanical Simulation",
-      "description": "Interactive dynamic jaw mechanics and stomatognathic physiology simulator based on the Artisynth/Slim TK model.",
-      "liveUrl": "",
-      "repoUrl": "https://github.com/drameet/stomatognathic-physiology"
+      "category": "Dynamic Jaw Mechanics",
+      "description": "Interactive stomatognathic physiology and mandibular biomechanics simulator.",
+      "liveUrl": "https://drameet.github.io/stomatognathic-physiology/"
+    },
+    {
+      "name": "3D Airway OGS",
+      "category": "Airway Visualization",
+      "description": "Interactive 3D airway assessment and orthognathic surgery educational viewer.",
+      "liveUrl": "https://3dairwayogs.netlify.app/"
+    },
+    {
+      "name": "MARPE vs SARPE in Cleft Care",
+      "category": "Clinical Decision Support",
+      "description": "Interactive educational comparison of skeletal expansion modalities in cleft palate care.",
+      "liveUrl": "https://cleft-patient-marpe-vs-sarpe.netlify.app/"
+    },
+    {
+      "name": "Dental AI Review",
+      "category": "AI Education Hub",
+      "description": "Structured review portal exploring applied AI tools and workflows in dentistry.",
+      "liveUrl": "https://dentalaireview.netlify.app/"
+    },
+    {
+      "name": "OrthoCropper",
+      "category": "Clinical Utility",
+      "description": "Browser-based orthodontic clinical photography alignment and cropping utility.",
+      "liveUrl": "https://orthocropper.netlify.app/"
+    },
+    {
+      "name": "Digital Contact Card",
+      "category": "Connect",
+      "description": "Quick mobile contact card for conferences, lectures, and clinical collaborations.",
+      "liveUrl": "https://drameetr-card.netlify.app/"
     }
   ],
   "experience": [

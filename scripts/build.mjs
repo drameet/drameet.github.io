@@ -41,12 +41,9 @@ function buildHtml(data) {
 
   const projectsHtml = projects
     .map((proj) => {
-      const links = [
-        proj.liveUrl ? `<a class="pill-link" href="${esc(proj.liveUrl)}" target="_blank" rel="noopener noreferrer">Live App</a>` : '',
-        proj.repoUrl ? `<a class="pill-link ghost" href="${esc(proj.repoUrl)}" target="_blank" rel="noopener noreferrer">Source</a>` : '',
-      ]
-        .filter(Boolean)
-        .join('');
+      const links = proj.liveUrl
+        ? `<a class="pill-link" href="${esc(proj.liveUrl)}" target="_blank" rel="noopener noreferrer">Open Live App &rarr;</a>`
+        : '';
       return `
         <article class="card project-card">
           <div class="project-top">
@@ -749,13 +746,8 @@ function buildReadme(data) {
 
   const projectRows = projects
     .map((p) => {
-      const links = [
-        p.liveUrl ? `[Live App](${p.liveUrl})` : '',
-        p.repoUrl ? `[Repo](${p.repoUrl})` : '',
-      ]
-        .filter(Boolean)
-        .join(' · ');
-      return `| **${p.name}** | ${p.category} | ${p.description} | ${links || '—'} |`;
+      const link = p.liveUrl ? `[Open App](${p.liveUrl})` : '—';
+      return `| **${p.name}** | ${p.category} | ${p.description} | ${link} |`;
     })
     .join('\n');
 

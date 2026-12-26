@@ -36,9 +36,15 @@ Certified in AI in Healthcare (IIIT Hyderabad, March 2026) and Founder of DENMED
 
 | Project | Category | Summary | Links |
 | :--- | :--- | :--- | :--- |
-| **DENMED AI Conversoft** | Surgical Planning Viewer | Web-based orthognathic virtual surgical plan demo viewer built on public sample CBCT data. | [Live App](https://drameet.github.io/conversoft/) · [Repo](https://github.com/drameet/conversoft) |
-| **Skull Atlas Interactive** | Interactive 3D Anatomy | Interactive 3D craniofacial and skull anatomy teaching atlas for dental and orthodontic learners. | [Repo](https://github.com/drameet/skull-atlas) |
-| **Stomatognathic Physiology** | Biomechanical Simulation | Interactive dynamic jaw mechanics and stomatognathic physiology simulator based on the Artisynth/Slim TK model. | [Repo](https://github.com/drameet/stomatognathic-physiology) |
+| **OrthoMech Lab** | Interactive Biomechanics | Phone-first interactive orthodontic biomechanics and loop-mechanics teaching simulator. | [Open App](https://orthomech-lab.vercel.app/) |
+| **DENMED AI Conversoft** | Surgical Planning Viewer | Web-based orthognathic virtual surgical plan demo viewer built on public sample CBCT data. | [Open App](https://drameet.github.io/conversoft/) |
+| **Skull Atlas Interactive** | 3D Craniofacial Anatomy | Interactive 3D skull and craniofacial anatomy teaching atlas for dental and orthodontic learners. | [Open App](https://drameet.github.io/skull-atlas/) |
+| **Stomatognathic Physiology** | Dynamic Jaw Mechanics | Interactive stomatognathic physiology and mandibular biomechanics simulator. | [Open App](https://drameet.github.io/stomatognathic-physiology/) |
+| **3D Airway OGS** | Airway Visualization | Interactive 3D airway assessment and orthognathic surgery educational viewer. | [Open App](https://3dairwayogs.netlify.app/) |
+| **MARPE vs SARPE in Cleft Care** | Clinical Decision Support | Interactive educational comparison of skeletal expansion modalities in cleft palate care. | [Open App](https://cleft-patient-marpe-vs-sarpe.netlify.app/) |
+| **Dental AI Review** | AI Education Hub | Structured review portal exploring applied AI tools and workflows in dentistry. | [Open App](https://dentalaireview.netlify.app/) |
+| **OrthoCropper** | Clinical Utility | Browser-based orthodontic clinical photography alignment and cropping utility. | [Open App](https://orthocropper.netlify.app/) |
+| **Digital Contact Card** | Connect | Quick mobile contact card for conferences, lectures, and clinical collaborations. | [Open App](https://drameetr-card.netlify.app/) |
 
 ## Capabilities
 
