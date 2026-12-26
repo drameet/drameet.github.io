@@ -23,7 +23,7 @@ Certified in AI in Healthcare (IIIT Hyderabad, March 2026) and Founder of DENMED
 - **3D CBCT Diagnostics & Digital Dentistry:** 3D Slicer & Blender automation, smartphone LiDAR / TrueDepth scanning, 3D photogrammetry, and voxel-level periodontal ligament patency auditing.
 - **Clinical Orthodontics & Biomechanics:** Temporary Anchorage Devices (TADs), laser-accelerated tooth movement, cleft orthodontics, and surgical-orthodontic care.
 - **AI in Healthcare & Education:** Generative AI for research, 3D vision-language models, agentic clinical workflows, and full-day hands-on AI courses (10+ lectures in 2026).
-- **Editorial & Research Leadership:** Editorial Board Member for BMC Oral Health (Springer Nature, Q1), Deep Science Publishing, and Section Editor for the Journal of the Indian Orthodontic Society.
+- **Editorial & Research Leadership:** Editorial Board Member for BMC Oral Health (Springer Nature, Q1), Deep Science Publishing, and the RGUHS Journal of Dental Sciences (Govt. of Karnataka).
 
 ## Recent Highlights & Awards
 
